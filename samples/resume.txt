@@ -1,0 +1,3 @@
+Alex Example — Backend Developer (fictional demo data)
+Python, Django, PostgreSQL, Redis, Docker, REST APIs, Git, pytest, Celery.
+Built multi-tenant APIs with JWT auth and background jobs.
